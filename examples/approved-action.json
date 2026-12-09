@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "status": "approved",
+  "action_type": "Procurement review",
+  "draft": "Example only: request manager and finance approval for the purchase, based on the synthetic procurement policy.",
+  "approved_at": "2026-01-01T10:00:00Z"
+}

@@ -44,6 +44,10 @@ python -m uvicorn main:app --reload
 
 Open <http://127.0.0.1:8000>. Select **Load demo data** and then **Retrieve answer**. The free demo returns verbatim passages; it does not call an LLM or require an API key. For generative answers, select AI mode and supply your own OpenAI API key on a trusted instance. Provider usage is billed separately. The default models are `gpt-4.1-mini` and `text-embedding-3-small`; override using `OPENAI_MODEL` and `OPENAI_EMBEDDING_MODEL` environment variables if needed. No key is committed or stored by the application.
 
+### Quick demo check
+
+Load the synthetic demo documents, ask a question about a policy, and compare the retrieved passages with the source document before reviewing an action proposal.
+
 ## Hosted deployment
 
 This application uses standard FastAPI/ASGI and may be deployed to a managed Python web service supporting FastAPI. Use `pip install -r requirements.txt` as the build command and `uvicorn main:app --host 0.0.0.0 --port $PORT` as the start command where the platform supports this convention. The platform supplies the runtime; you do not need to operate a server or configure Docker. Use HTTPS. Deployment has not been performed or verified. Do not expose the prototype to confidential documents or untrusted public traffic without additional security controls.

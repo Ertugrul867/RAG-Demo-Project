@@ -1,4 +1,4 @@
-# KnowledgeOps — Enterprise AI Knowledge & Automation System
+# Retrieval-Augmented Generation (RAG)
 
 A cloud-ready portfolio prototype for document question answering, evidence review and human-in-the-loop business workflows. No database, Docker, self-managed infrastructure or local LLM required. The application is stateless: document passages and review history live in the active browser session, and requests are processed by a Python API.
 
